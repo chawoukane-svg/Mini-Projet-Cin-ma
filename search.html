@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciné-du-Village - Rechercher</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="src/search.js"></script>
+</head>
+<body>
+<header>
+    <a href="index.html">Ciné+</a>
+    <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="search.html">Rechercher</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Rechercher un film</h1>
+    <form id="form-recherche">
+        <label for="champ-recherche">Titre du film (en anglais de préférence)</label>
+        <input id="champ-recherche" type="search" placeholder="Ex: Inception, Dune...">
+    </form>
+
+    <p id="message" role="status"></p>
+    <div id="resultats" class="grille"></div>
+    <button id="btn-plus" type="button" style="display: none;">Charger plus</button>
+</main>
+
+<footer>
+    <p>© 2026 Ciné-du-Village</p>
+</footer>
+</body>
+</html>
